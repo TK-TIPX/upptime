@@ -14,7 +14,7 @@
     "timeDay": 2108,
     "timeWeek": 1783,
     "timeMonth": 1812,
-    "timeYear": 1409,
+    "timeYear": 1410,
     "dailyMinutesDown": {
       "2025-12-18": 28,
       "2026-07-01": 296,
@@ -179,16 +179,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/tipx.sao-x.com.ico",
     "slug": "tipx",
     "status": "down",
-    "uptime": "99.06%",
+    "uptime": "99.05%",
     "uptimeDay": "46.91%",
-    "uptimeWeek": "68.95%",
-    "uptimeMonth": "74.68%",
-    "uptimeYear": "97.76%",
+    "uptimeWeek": "67.37%",
+    "uptimeMonth": "74.31%",
+    "uptimeYear": "97.73%",
     "time": 2223,
     "timeDay": 10281,
     "timeWeek": 7798,
     "timeMonth": 5725,
-    "timeYear": 2262,
+    "timeYear": 2264,
     "dailyMinutesDown": {
       "2026-01-08": 21,
       "2026-02-20": 45,
@@ -214,8 +214,9 @@
       "2026-11-27": 68,
       "2026-11-29": 714,
       "2026-11-30": 545,
-      "2026-12-03": 642,
-      "2026-12-02": 361
+      "2026-12-03": 764,
+      "2026-12-02": 361,
+      "2026-12-04": 38
     }
   },
   {
