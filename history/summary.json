@@ -5,7 +5,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/netinfo.takming.edu.tw.ico",
     "slug": "tip",
     "status": "up",
-    "uptime": "84.23%",
+    "uptime": "84.24%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -13,7 +13,7 @@
     "time": 1413,
     "timeDay": 2030,
     "timeWeek": 1824,
-    "timeMonth": 1931,
+    "timeMonth": 1936,
     "timeYear": 1509,
     "dailyMinutesDown": {
       "2026-07-01": 296,
@@ -177,17 +177,17 @@
     "url": "https://tipx.sao-x.com",
     "icon": "https://icons.duckduckgo.com/ip3/tipx.sao-x.com.ico",
     "slug": "tipx",
-    "status": "up",
+    "status": "down",
     "uptime": "98.44%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "85.04%",
     "uptimeMonth": "76.60%",
     "uptimeYear": "96.00%",
-    "time": 2279,
-    "timeDay": 1472,
-    "timeWeek": 3291,
-    "timeMonth": 3529,
-    "timeYear": 2423,
+    "time": 2281,
+    "timeDay": 2499,
+    "timeWeek": 3308,
+    "timeMonth": 3562,
+    "timeYear": 2425,
     "dailyMinutesDown": {
       "2026-01-08": 21,
       "2026-02-20": 45,
@@ -239,7 +239,8 @@
       "2026-12-26": 235,
       "2026-12-29": 264,
       "2026-12-30": 237,
-      "2026-12-31": 202
+      "2026-12-31": 202,
+      "2027-01-01": 0
     }
   },
   {
